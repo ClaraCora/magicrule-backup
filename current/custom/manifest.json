@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "syncedAt": "2026-12-20T23:40:33.107Z",
+  "syncedAt": "2026-12-22T02:12:41.276Z",
   "sources": {
     "vpsdance-ai": {
       "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/surge/all.list",
       "repo": "https://github.com/VPSDance/ai-proxy-rules",
       "license": "MIT",
-      "bytes": 15648,
-      "sha256": "c0f25f5c853f1ca4ae6568516ff423eeceaebce00ce256ebffcd0a79b110702e"
+      "bytes": 22833,
+      "sha256": "7568f115fe3c63a7e1ed49746d9f72563c15da2ad0c795ec52c6085ae4aeb8a6"
     },
     "sukka-ai": {
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/non_ip/ai.conf",
@@ -20,8 +20,8 @@
       "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/refs/heads/master",
       "repo": "https://github.com/v2fly/domain-list-community",
       "license": "MIT",
-      "bytes": 358770,
-      "sha256": "c58892b17ae1a547b6cf8b8d99b07e4f0d402bef96d05c187d78bd06907c9bdd"
+      "bytes": 358784,
+      "sha256": "e13fc6d269eb8e5160c5b61c7f64b578a14bf178e2d924927dc9c4d168d10cf6"
     },
     "acl4ssr-music": {
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetEaseMusic.list",
@@ -49,12 +49,12 @@
   "files": [
     {
       "file": "Mihomo/ForeignAI.yaml",
-      "sha256": "e8582b133911bc14b339344762eee61db00c44e98f001f79506ecf680b8511cd",
-      "bytes": 10978,
-      "changedAt": "2026-11-28T08:29:50.697Z",
+      "sha256": "a49a80fb56412c0679356cd4026eadc8fb9f82f49bc220d20625e765585e1544",
+      "bytes": 10964,
+      "changedAt": "2026-12-22T02:12:41.276Z",
       "typeCounts": {
-        "DOMAIN": 43,
-        "DOMAIN-SUFFIX": 266
+        "DOMAIN": 45,
+        "DOMAIN-SUFFIX": 264
       }
     },
     {
@@ -69,12 +69,12 @@
     },
     {
       "file": "Egern/ForeignAI.yaml",
-      "sha256": "54ae0b4ad8fcdac04c7de8a3b03ee9d1ab78be40e2b8f51966813b3ed6205692",
+      "sha256": "048cad67396fe6b2a34a476ccdf21c0d853d3b46c6ea9ce3d149dd3eb080f95e",
       "bytes": 6992,
-      "changedAt": "2026-11-28T08:29:50.697Z",
+      "changedAt": "2026-12-22T02:12:41.276Z",
       "typeCounts": {
-        "DOMAIN": 43,
-        "DOMAIN-SUFFIX": 266
+        "DOMAIN": 45,
+        "DOMAIN-SUFFIX": 264
       }
     },
     {
@@ -89,12 +89,12 @@
     },
     {
       "file": "Loon/ForeignAI.list",
-      "sha256": "0577faebdeefe184a345f76461a85504db03338198afd3b142e61e8c75b64dcf",
-      "bytes": 9733,
-      "changedAt": "2026-11-28T08:29:50.697Z",
+      "sha256": "6551d0bae8323eb8c083ab5691423b9dae0502fa1de21b1cfe2b497006bdfd67",
+      "bytes": 9719,
+      "changedAt": "2026-12-22T02:12:41.276Z",
       "typeCounts": {
-        "DOMAIN": 43,
-        "DOMAIN-SUFFIX": 266
+        "DOMAIN": 45,
+        "DOMAIN-SUFFIX": 264
       }
     },
     {
@@ -109,12 +109,12 @@
     },
     {
       "file": "Surge/ForeignAI.list",
-      "sha256": "0577faebdeefe184a345f76461a85504db03338198afd3b142e61e8c75b64dcf",
-      "bytes": 9733,
-      "changedAt": "2026-11-28T08:29:50.697Z",
+      "sha256": "6551d0bae8323eb8c083ab5691423b9dae0502fa1de21b1cfe2b497006bdfd67",
+      "bytes": 9719,
+      "changedAt": "2026-12-22T02:12:41.276Z",
       "typeCounts": {
-        "DOMAIN": 43,
-        "DOMAIN-SUFFIX": 266
+        "DOMAIN": 45,
+        "DOMAIN-SUFFIX": 264
       }
     },
     {
